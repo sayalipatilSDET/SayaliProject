@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-18T18:01:53 IST" name="Default suite" finished-at="2026-02-18T18:02:11 IST" duration-ms="17490">
+  <suite started-at="2026-02-18T18:39:04 IST" name="Default suite" finished-at="2026-02-18T18:39:52 IST" duration-ms="47567">
     <groups>
     </groups>
-    <test started-at="2026-02-18T18:01:53 IST" name="Default test" finished-at="2026-02-18T18:02:11 IST" duration-ms="17490">
+    <test started-at="2026-02-18T18:39:04 IST" name="Default test" finished-at="2026-02-18T18:39:52 IST" duration-ms="47567">
       <class name="com.OrangeHRM.testcases.TestCases">
-        <test-method signature="launchbrowser()[pri:0, instance:com.OrangeHRM.testcases.TestCases@411f53a0]" started-at="2026-02-18T18:01:53 IST" name="launchbrowser" finished-at="2026-02-18T18:02:11 IST" duration-ms="17443" status="PASS">
+        <test-method signature="launchbrowser()[pri:0, instance:com.OrangeHRM.testcases.TestCases@411f53a0]" started-at="2026-02-18T18:39:05 IST" name="launchbrowser" finished-at="2026-02-18T18:39:52 IST" duration-ms="47526" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchbrowser -->
